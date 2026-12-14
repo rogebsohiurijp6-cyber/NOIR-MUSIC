@@ -1,8 +1,11 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
 
     <application
         android:label="NOIR MUSIC"
@@ -19,6 +22,7 @@
             </intent-filter>
 
         </activity>
+
     </application>
 
 </manifest>
