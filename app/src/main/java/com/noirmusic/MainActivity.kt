@@ -81,7 +81,7 @@ class MainActivity : Activity() {
         }
         scroll.addView(
             page,
-            ScrollView.LayoutParams(
+            ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
             )
@@ -140,7 +140,7 @@ class MainActivity : Activity() {
             setHintTextColor(mutedColor)
             setTextColor(Color.WHITE)
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setPadding(16.dp(), 10.dp(), 16.dp(), 10.dp())
             background = roundedBackground(cardColor, 16)
         }
