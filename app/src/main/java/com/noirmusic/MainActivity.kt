@@ -140,7 +140,7 @@ class MainActivity : Activity() {
             setHintTextColor(mutedColor)
             setTextColor(Color.WHITE)
             textSize = 15f
-            setSingleLine(true)
+            maxLines = 1
             setPadding(16.dp(), 10.dp(), 16.dp(), 10.dp())
             background = roundedBackground(cardColor, 16)
         }
